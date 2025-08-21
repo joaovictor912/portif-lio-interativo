@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JVPLA - Portfólio 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="desktop">
+
+        <div class="desktop-icon" data-target="window-projects">
+            <img src="https://win98icons.alexmeub.com/icons/png/directory_closed-4.png" alt="Ícone de Projetos">
+            <span>Projetos</span>
+        </div>
+        <div class="desktop-icon" data-target="window-skills">
+            <img src="https://win98icons.alexmeub.com/icons/png/computer_2-4.png" alt="Ícone de Skills">
+            <span>Habilidades</span>
+        </div>
+        <div class="desktop-icon" data-target="window-certs">
+            <img src="https://win98icons.alexmeub.com/icons/png/notepad-2.png" alt="Ícone de Certificados" alt="Ícone de Certificados">
+            <span>Certificados</span>
+        </div>
+
+
+        <div class="window" id="window-welcome">
+            <div class="title-bar">
+                <span class="title">BEM-VINDO.txt</span>
+                <button class="close-button" data-target="window-welcome">X</button>
+            </div>
+            <div class="window-content">
+                <h1>Olá! Eu sou João Victor P. de L. dos Anjos</h1>
+                <p>Estudante do 3º ano de Engenharia da Computação, sempre em busca de aprender e colocar em prática o que estudo. Tenho grande interesse em Dados, Inteligência Artificial, Desenvolvimento de Software e Redes, áreas onde posso explorar desafios, criar soluções e evoluir constantemente.</p>
+            </div>
+            <div class="resizer resizer-t" data-direction="t"></div>
+            <div class="resizer resizer-r" data-direction="r"></div>
+            <div class="resizer resizer-b" data-direction="b"></div>
+            <div class="resizer resizer-l" data-direction="l"></div>
+            <div class="resizer resizer-tl" data-direction="tl"></div>
+            <div class="resizer resizer-tr" data-direction="tr"></div>
+            <div class="resizer resizer-br" data-direction="br"></div>
+            <div class="resizer resizer-bl" data-direction="bl"></div>
+        </div>
+
+        <div class="window hidden" id="window-projects">
+            <div class="title-bar">
+                <span class="title">PROJETOS.exe</span>
+                <button class="close-button" data-target="window-projects">X</button>
+            </div>
+            <div class="window-content">
+                <h2>Meus Projetos Principais</h2>
+                <ul class="project-list">
+                    <li class="project-item">
+                        <div class="project-title">
+                            <span class="arrow"></span>
+                            <strong>Projeto 1: Corretor de Provas</strong>
+                        </div>
+                        <div class="project-description">
+                            <p>Uma aplicação móvel multiplataforma, desenvolvida em Flutter, que automatiza a correção de provas de múltipla escolha. Utilizando a câmera do dispositivo, o sistema aplica técnicas de visão computacional + inteligência artificial com um backend em Python para analisar as folhas de resposta, comparar com um gabarito mestre e fornecer o resultado instantaneamente. O projeto inclui gestão de turmas e provas, armazenamento persistente de dados e a capacidade de exportar relatórios detalhados para ficheiros Excel (.xlsx). A arquitetura cliente-servidor garante que o processamento pesado seja feito na nuvem, mantendo o aplicativo leve e rápido. <a href="#">Ver mais</a>.</p>
+                        </div>
+                    </li>
+                    <li class="project-item">
+                        <div class="project-title">
+                            <span class="arrow"></span>
+                            <strong>Projeto 2: Previsão Fórmula 1</strong>
+                        </div>
+                        <div class="project-description">
+                            <p>Este projeto de ciência de dados desenvolve e avalia modelos de machine learning para simular o grid de largada de futuras corridas de Fórmula 1. O sistema utiliza dados históricos oficiais para treinar modelos preditivos e aplica fatores de desempenho calculados para refinar os resultados, gerando uma classificação simulada que leva em conta a performance histórica de equipes e pilotos. O projeto compara a performance de um modelo de base (Regressão Linear) com um modelo mais avançado (Random Forest) e implementa uma lógica híbrida para tratar pilotos novatos, utilizando dados de suas temporadas de estreia para criar fatores de desempenho relevantes.</p>
+                        </div>
+                    <li class="project-item">
+                        <div class="project-title">
+                            <span class="arrow"></span>
+                            <strong>Projeto 3: Art Seeker – Busca Semântica de Obras de Arte</strong>
+                        </div>
+                        <div class="project-description">
+                            <p>O Art Seeker é uma aplicação de Inteligência Artificial voltada para a busca interativa em grandes acervos de obras de arte. A solução utiliza modelos de NLP (Processamento de Linguagem Natural) para compreender consultas em linguagem natural, como “pinturas renascentistas com anjos e temas religiosos”.O sistema transforma essas consultas em vetores semânticos (embeddings) e realiza a comparação com descrições das obras no acervo.Além disso, um CrossEncoder baseado em redes neurais reavalia os pares [consulta, obra], garantindo maior precisão na ordenação dos resultados.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="resizer resizer-t" data-direction="t"></div>
+            <div class="resizer resizer-r" data-direction="r"></div>
+            <div class="resizer resizer-b" data-direction="b"></div>
+            <div class="resizer resizer-l" data-direction="l"></div>
+            <div class="resizer resizer-tl" data-direction="tl"></div>
+            <div class="resizer resizer-tr" data-direction="tr"></div>
+            <div class="resizer resizer-br" data-direction="br"></div>
+            <div class="resizer resizer-bl" data-direction="bl"></div>
+        </div>
+        
+        <div class="window hidden" id="window-skills">
+            <div class="title-bar">
+                <span class="title">SKILLS.log</span>
+                <button class="close-button" data-target="window-skills">X</button>
+            </div>
+            <div class="window-content skills">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="linguagens">Linguagens</button>
+                    <button class="tab-button" data-tab="ferramentas">Ferramentas</button>
+                    <button class="tab-button" data-tab="idiomas">Idiomas</button>
+                </div>
+                <div class="tab-contents">
+                    <div class="tab-pane active" data-tab="linguagens">
+                        <span class="skill">Python</span>
+                        <span class="skill">Java</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">C</span>
+                        <span class="skill">CSS3</span>
+                        <span class="skill">SQL (banco de dados)</span>
+                    </div>
+                    <div class="tab-pane" data-tab="ferramentas">
+                        <span class="skill">Git & GitHub</span>
+                        <span class="skill">Excel</span>
+                        <span class="skill">Pacote Office</span>
+                        <span class="skill">MySql</span>
+                        <span class="skill">Cloud Computing</span>
+                        <span class="skill">Configuração de Redes TCP/IP</span>
+                        <span class="skill">Análise de Protocolos (HTTP, DNS)</span>
+                        <span class="skill">Segurança de Redes (Firewall, VPN)</span>
+                    </div>
+                    <div class="tab-pane" data-tab="idiomas">
+                        <span class="skill">Português (Nativo)</span>
+                        <span class="skill">Inglês (Avançado)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="resizer resizer-t" data-direction="t"></div>
+            <div class="resizer resizer-r" data-direction="r"></div>
+            <div class="resizer resizer-b" data-direction="b"></div>
+            <div class="resizer resizer-l" data-direction="l"></div>
+            <div class="resizer resizer-tl" data-direction="tl"></div>
+            <div class="resizer resizer-tr" data-direction="tr"></div>
+            <div class="resizer resizer-br" data-direction="br"></div>
+            <div class="resizer resizer-bl" data-direction="bl"></div>
+        </div>
+
+        <div class="window hidden" id="window-certs">
+            <div class="title-bar">
+                <span class="title">CERTIFICADOS.dat</span>
+                <button class="close-button" data-target="window-certs">X</button>
+            </div>
+            <div class="window-content">
+                <h2>Minhas Certificações</h2>
+                <ul class="project-list">
+                    <li class="project-item">
+                        <div class="project-title">
+                            <span class="arrow"></span>
+                            <strong>Nome da Certificação 1 (Ex: AWS Cloud Practitioner)</strong>
+                        </div>
+                        <div class="project-description">
+                            <p>Breve descrição da certificação, a instituição emissora e as habilidades que ela comprova. Você pode adicionar um link para a credencial aqui. <a href="#">Ver Credencial</a>.</p>
+                        </div>
+                    </li>
+                    <li class="project-item">
+                        <div class="project-title">
+                            <span class="arrow"></span>
+                            <strong>Nome da Certificação 2 (Ex: Google Data Analytics)</strong>
+                        </div>
+                        <div class="project-description">
+                            <p>Descrição da segunda certificação. <a href="#">Ver Credencial</a>.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="resizer resizer-t" data-direction="t"></div>
+            <div class="resizer resizer-r" data-direction="r"></div>
+            <div class="resizer resizer-b" data-direction="b"></div>
+            <div class="resizer resizer-l" data-direction="l"></div>
+            <div class="resizer resizer-tl" data-direction="tl"></div>
+            <div class="resizer resizer-tr" data-direction="tr"></div>
+            <div class="resizer resizer-br" data-direction="br"></div>
+            <div class="resizer resizer-bl" data-direction="bl"></div>
+        </div>
+
+    </div>
+
+    <div id="taskbar">
+        <button id="start-button">
+            <img src="https://win98icons.alexmeub.com/icons/png/windows-0.png" alt="Start icon">
+            <span>Start</span>
+        </button>
+        <div id="taskbar-apps"></div>
+        <div id="clock"></div>
+    </div>
+
+    <div id="snap-preview"></div>
+    <script src="script.js"></script>
+</body>
+</html>
